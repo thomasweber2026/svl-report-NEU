@@ -1,0 +1,12 @@
+{
+  "name": "svl-spielbericht-generator",
+  "version": "1.0.0",
+  "description": "SV Bäck Lambrechten Spielbericht Generator mit Claude AI",
+  "main": "api/generate.js",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
